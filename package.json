@@ -1,0 +1,12 @@
+{
+  "name": "location-logger",
+  "version": "1.0.0",
+  "description": "Simple location logger backend for Siri Shortcut",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
